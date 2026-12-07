@@ -138,7 +138,7 @@ resource "azurerm_application_gateway" "appgateway" {
   sku {
     name     = var.waf_policy_enabled ? "WAF_v2" : var.sku
     tier     = var.waf_policy_enabled ? "WAF_v2" : "Standard_v2"
-    capacity = 2
+    capacity = 1
   }
 
   ssl_policy {
